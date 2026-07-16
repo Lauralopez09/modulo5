@@ -1,0 +1,15 @@
+Evento: Un reporte de incidencia cambia su estado a 
+"Solucionado" en la base de datos
+Acción: Enviar un mensaje de notificación a un canal público de Telegram 
+para mantener informada a la comunidad.
+Mensaje:Meta cumplida reporte Solucionado
+
+¿Qué información no debería enviarse por seguridad?
+
+Información que no debe enviarse: 
+El nombre o datos de contacto del ciudadano que
+creó originalmente la queja, nombres o datos personales
+de los funcionarios públicos
+implicados, ni coordenadas geográficas exactas (GPS) 
+asociadas a viviendas privadas. Solo se comparte
+la categoría general y el sector.

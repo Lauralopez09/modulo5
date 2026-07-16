@@ -1,0 +1,17 @@
+1. Historia 1: Como ciudadano quiero registrar una incidencia para 
+   dejar evidencia del caso.
+   (Prioridad: Muy Alta - Es la base de datos de la solución comunitaria).
+
+2. Historia 2: Como miembro del equipo quiero 
+   consultar reportes para hacer seguimiento.
+   (Prioridad: Alta - Permite la visualización y auditoría de la 
+   información registrada).
+
+3. Historia 3: Como coordinador quiero recibir una alerta en Telegram para revisar un nuevo reporte.
+   (Prioridad: Media - Automatiza la coordinación y agiliza la atención del equipo de veeduría).
+
+4. Historia 4: Como ciudadano afectado quiero 
+   apoyar o votar por un reporte existente para visibilizar 
+   los problemas comunes de mi sector.
+   (Prioridad: Baja - Añade valor colaborativo, 
+   pero requiere que el registro y la consulta ya funcionen).

@@ -1,0 +1,39 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+Las dos primeras tareas que desarrollaría son:
+
+Historia 1: Registro de incidencias 
+(Como ciudadano quiero registrar una incidencia.
+
+Historia 2: Consulta y seguimiento de reportes
+(Como miembro del equipo quiero consultar reportes.
+
+2. ¿Por qué son las más importantes?
+Son las más importantes porque constituyen el Núcleo de Valor 
+(MVP - Producto Mínimo Viable) del sistema:
+
+Sin la Historia 1, la base de datos está vacía; no hay información 
+que procesar, auditar ni solucionar. Es el punto de partida indispensable.
+
+Sin la Historia 2, los reportes creados 
+se quedarían en un limbo técnico invisible para la comunidad.
+
+Al juntar ambas, completas el flujo básico de valor de la veeduría: 
+un ciudadano reporta un problema y la 
+comunidad/equipo de veeduría puede verlo y seguirlo. 
+Las notificaciones (Telegram) y la priorización social (votos) 
+son mejoras excelentes, pero inútiles si la base de datos o la 
+visualización no existen.
+
+3. ¿Qué significa que una tarea esté "terminada" (Definition of Done - DoD)?
+Para mí, que una tarea esté "terminada" significa que el entregable 
+ha superado todos los controles de calidad,
+es completamente funcional y está listo para que el usuario final lo utilice
+sin riesgo de romper el sistema. No basta con que el código
+"escriba en mi máquina"; debe estar integrado y verificado de extremo a extremo.
+
+Escribe una definición
+simple de terminado con al menos 3 criterios. 
+
+Cumple con los criterios de aceptación
+Código probado y sin errores críticos
+Integrado en la rama principal (Git)
